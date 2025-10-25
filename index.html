@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 4 - Responsive Beautiful UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+  <div class="logo">MyWebsite</div>
+  <div class="menu-toggle" id="mobile-menu">&#9776;</div> 
+  <nav>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <section class="hero">
+    <h1>Welcome to Our Modern Website</h1>
+    <p>Beautiful, responsive, and fully mobile-friendly design using CSS media queries.</p>
+    <a href="#" class="btn">Get Started</a>
+  </section>
+
+  <section class="features">
+    <div class="feature">
+      <h2>Fast Performance</h2>
+      <p>Optimized for speed and smooth experience on any device.</p>
+    </div>
+    <div class="feature">
+      <h2>Clean Design</h2>
+      <p>Modern UI with elegant colors and intuitive layout.</p>
+    </div>
+    <div class="feature">
+      <h2>Responsive</h2>
+      <p>Looks great on all devices using flexible layouts and media queries.</p>
+    </div>
+  </section>
+
+  <section class="gallery">
+    <img src="https://via.placeholder.com/400x250" alt="Gallery Image">
+    <img src="https://via.placeholder.com/400x250" alt="Gallery Image">
+    <img src="https://via.placeholder.com/400x250" alt="Gallery Image">
+  </section>
+
+  <footer>
+    <p>&copy; 2025 MyWebsite. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const mobileMenu = document.getElementById('mobile-menu');
+    const navLinks = document.querySelector('.nav-links');
+
+    mobileMenu.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
